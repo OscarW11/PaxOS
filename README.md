@@ -1,5 +1,7 @@
 # PaxOS 1.0.1 — El Capitan
 
+![Banner](PaxOS-Banner.png)
+
 **PaxOS** is a macOS-inspired Linux distribution built on Kubuntu 26.04 LTS (Resolute) with KDE Plasma 6, custom frosted themes, curated typography, and an integrated rolling update repository.
 
 ## Download
