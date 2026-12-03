@@ -8,7 +8,7 @@
 * **ISO Image:** [paxos-1.0.1-el-capitan-amd64.iso (6.5 GiB)](https://sourceforge.net)
 * **SHA-256 Checksum:** [paxos-1.0.1-el-capitan-amd64.iso.sha256](https://sourceforge.net)
   ```text
-  
+  b9d9673387d9ecd2fb7b5942a029c70ca1a27dd51b1616fde8a84df5c0371676
   ```
 
 ### Verify Your Download
