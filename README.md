@@ -5,8 +5,8 @@
 **PaxOS** is a macOS-inspired Linux distribution built on Kubuntu 26.04 LTS (Resolute) with KDE Plasma 6, custom frosted themes, curated typography, and an integrated rolling update repository.
 
 ## Download
-* **ISO Image:** [paxos-1.0.1-el-capitan-amd64.iso (6.5 GiB)](https://sourceforge.net)
-* **SHA-256 Checksum:** [paxos-1.0.1-el-capitan-amd64.iso.sha256](https://sourceforge.net)
+* **ISO Image:** [paxos-1.0.1-el-capitan-amd64.iso (6.5 GiB)](https://sourceforge.net/projects/paxos/files/1.0.1-el-capitan/)
+* **SHA-256 Checksum:** [paxos-1.0.1-el-capitan-amd64.iso.sha256](https://sourceforge.net/projects/paxos/files/1.0.1-el-capitan/)
   ```text
   b9d9673387d9ecd2fb7b5942a029c70ca1a27dd51b1616fde8a84df5c0371676
   ```
