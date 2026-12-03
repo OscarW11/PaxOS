@@ -1,0 +1,32 @@
+Package: paxos-artwork
+Version: 1.0.0
+Architecture: all
+Maintainer: Oscar <oscar@paxos.local>
+Depends: plymouth, sddm, qt-style-kvantum-themes, qml6-module-qt5compat-graphicaleffects
+Filename: ./paxos-artwork_1.0.0_all.deb
+Size: 15989750
+MD5sum: 99324df947eb0b834fb564869878a836
+SHA1: b3cbd07b11d69e018a788fe791849e9e03aa41b4
+SHA256: d60688e675fea0812f0f818784cbb1989bc0636b1af547dec1a41f52933379d4
+Section: x11
+Priority: optional
+Description: PaxOS 1.0 El Capitan artwork, themes, SDDM, fonts, and Plymouth boot splash
+ Bundled Plasma themes, window decorations, icons, Qt6-ready Sugar Candy SDDM theme,
+ wallpapers, community widgets, Google Sans fonts, and PaxOS peace Plymouth splash.
+
+Package: paxos-desktop
+Version: 1.0.0
+Architecture: all
+Maintainer: Oscar <oscar@paxos.local>
+Depends: paxos-artwork, qt-style-kvantum, firefox, steam-installer
+Filename: ./paxos-desktop_1.0.0_all.deb
+Size: 96724
+MD5sum: 5db3e1773000274b4704e93868e82c50
+SHA1: b0aef8d60ed2b8946651807efb60a8b77deeb907
+SHA256: 2de84446b4a8d98b0ad8ac37710f1594bdb63af30dfdadaf9e33b941a187131b
+Section: metapackages
+Priority: optional
+Description: PaxOS 1.0 El Capitan desktop environment and default configuration
+ Configures the default PaxOS mid-2010s Plasma desktop layout, light theme,
+ Sugar Candy login screen, system branding, and default laptop applications.
+
