@@ -1,27 +1,27 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Fri, 04 Dec 2026 19:42:35 +0000
+Date: Fri, 04 Dec 2026 19:43:53 +0000
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e                0 Packages
- 41b75212e5865b6c3acbec484317c9d5               29 Packages.gz
- 0ddc592f8d15cfbc05cfcab935775849               38 Release
+ e989020f95964720e497714c9dcdf4c8               29 Packages.gz
+ e38f543952d420d500fc91c3784c88b5               38 Release
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709                0 Packages
- 79b39b7eb7c31ad09ffa068ea31a7a672fa408e9               29 Packages.gz
- 4961c16fb54a624a73516dc4f83da322301cb58c               38 Release
+ d4989206a625a303d27c93aa068f40fdd110f62f               29 Packages.gz
+ 4e870288848715d7935bd1c1f059a03627c3526b               38 Release
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 Packages
- c6dcc8aeee00550651bd071ec22a6b1918acc243eef3fb87dae99cf9987f3bf3               29 Packages.gz
- a278b65689aee135a8d3abb0fb482ad71c3763958d38b48eec85700af9b6cdb4               38 Release
+ aa2da6778131aa5c9b6b3271331831e922e66af768ef6289185e6e553771400e               29 Packages.gz
+ 1de837301830419b1fa03914684861fef62f1b9eb0c5b23a9effeba27f4aeb6c               38 Release
 SHA512:
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 Packages
- 224123865f732875795a0e649bec118e44a29fb96498ff898239e2525de8e0f0f6fd44fbb4afc4eb539efdd5780238eecfa2a316c4d13740acbaab196bdaad5e               29 Packages.gz
- 00eed4aadbb82b6e43a2706c1bf78c1d790165f887e60af9c8b7377bb42097d80a748010a185b6f19b7ebf7ef7abd6b5b909f4bfef5d338518df8ef4d4b5d260               38 Release
+ eafa6fb7e788ec9e6261f8d4f86247dda61da6ec2b27bc4f8996c3f9313794f9fbbd873c12d60f4a3632ef3e34a3983095df5138c48a8e7547e2f3b81f5f1208               29 Packages.gz
+ bfa014b5c78d9d9ba8278396d5166c0f3729246814f29315c5a624a96df7c2b7622b3817c994f73db511fa0ff3739fd8d232a544fc45bfc4fda349dd618e3bc5               38 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSbf54oyk7Mj36ZK2RgJDsuxRAkMwUCaxMXqwAKCRBgJDsuxRAk
-MwatAP0UeH1WgT/TP3cipm1dXNd5BuxmBEQThBzdy39Xhk0HKgD9FHIflZYz2IRQ
-tvIo+qatY1qLBQfiIstRbQgtmMsS3AM=
-=Gah8
+iHUEARYKAB0WIQSbf54oyk7Mj36ZK2RgJDsuxRAkMwUCaxMX+QAKCRBgJDsuxRAk
+MzkfAP0VAY317qDKbt2HJNP3yBtvOstOOBAzIlQS5bIAh8raOwEAx5tol3d+jcwW
+goCHj8JqI0Bbv7j+ejIvYurJRI+nogs=
+=tnkW
 -----END PGP SIGNATURE-----
