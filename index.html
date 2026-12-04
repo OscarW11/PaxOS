@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaxOS — A New Way to Experience Your Computer</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root { --bg: #0f1113; --card: rgba(24, 26, 29, 0.78); --card-border: rgba(255, 255, 255, 0.12); --text: #f3f5f7; --muted: #a6aeb6; --accent: #3b82f6; --accent-hover: #2563eb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    .hero { position: relative; min-height: 100vh; width: 100%; background: linear-gradient(180deg, rgba(10, 14, 20, 0.28) 0%, rgba(10, 14, 20, 0.12) 48%, rgba(10, 14, 20, 0.58) 100%), url("hero-el-capitan.jpg") center center / cover no-repeat; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 64px 20px 26px; text-align: center; }
+    .hero-brand { max-width: 780px; margin-top: 2vh; }
+    .hero-logo { width: min(560px, 84vw); height: auto; filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35)); }
+    .hero-slogan { margin-top: 14px; font-size: clamp(1.1rem, 2.5vw, 1.65rem); font-weight: 500; color: #fff; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65); }
+    .hero-bottom { display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; }
+    .version-badge { font-family: "JetBrains Mono", monospace; font-size: 0.92rem; font-weight: 500; color: #fff; background: rgba(18, 20, 24, 0.52); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.18); padding: 6px 16px; border-radius: 999px; }
+    .dock-nav { display: inline-flex; background: rgba(250, 250, 252, 0.92); backdrop-filter: blur(18px); border-radius: 16px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38); overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.6); }
+    .dock-nav a { color: #141619; text-decoration: none; font-weight: 600; font-size: 1.02rem; padding: 15px 34px; transition: background 0.18s ease; }
+    .dock-nav a + a { border-left: 1px solid rgba(0, 0, 0, 0.12); }
+    .dock-nav a:hover { background: rgba(0, 0, 0, 0.07); }
+    .container { max-width: 1040px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-direction: column; gap: 64px; }
+    .section-title { font-size: 1.85rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .section-sub { color: var(--muted); margin-bottom: 24px; font-size: 1.02rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--card-border); border-radius: 18px; padding: 26px; backdrop-filter: blur(16px); }
+    .card h3 { font-size: 1.18rem; margin-bottom: 8px; }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+    .btn { display: inline-flex; align-items: center; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 0.96rem; padding: 12px 22px; border-radius: 11px; transition: background 0.18s ease; }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-secondary { background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.15); }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.15); }
+    .code-box { background: #0a0c0e; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 11px; padding: 12px 14px; font-family: "JetBrains Mono", monospace; font-size: 0.82rem; color: #dce3ea; overflow-x: auto; margin: 12px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .copy-btn { background: rgba(255, 255, 255, 0.1); color: #fff; border: none; border-radius: 7px; padding: 6px 10px; font-size: 0.78rem; font-weight: 600; cursor: pointer; flex-shrink: 0; }
+    .copy-btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .tag-beta { display: inline-block; background: rgba(69, 173, 94, 0.18); color: #6ee787; border: 1px solid rgba(69, 173, 94, 0.35); font-size: 0.76rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+    footer { border-top: 1px solid rgba(255, 255, 255, 0.08); text-align: center; padding: 32px 20px; color: var(--muted); font-size: 0.88rem; }
+    @media (max-width: 540px) { .dock-nav a { padding: 13px 20px; font-size: 0.94rem; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-brand">
+      <img src="paxos-logo-text.png" alt="PaxOS" class="hero-logo" />
+      <p class="hero-slogan">A New Way to Experience Your Computer</p>
+    </div>
+    <div class="hero-bottom">
+      <div class="version-badge">Current Version 1.0.1 El Capitan</div>
+      <nav class="dock-nav" aria-label="Primary">
+        <a href="#social">Social</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#repo">Repo</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section id="downloads">
+      <h2 class="section-title">Downloads</h2>
+      <p class="section-sub">Built on Kubuntu 26.04 LTS (Resolute) with KDE Plasma 6, frosted desktop styling, and seamless rolling updates.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>PaxOS 1.0.1 — El Capitan</h3>
+          <p>64-bit PC / Laptop ISO Image (6.5 GiB)</p>
+          <div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px;">
+            <a class="btn" href="https://github.com">Download ISO (6.5 GiB)</a>
+            <a class="btn btn-secondary" href="https://github.com">All Releases</a>
+          </div>
+          <div class="code-box" style="margin-top: 18px;">
+            <code id="sha-text">b9d9673387d9ecd2fb7b5942a029c70ca1a27dd51b1616fde8a84df5c0371676</code>
+            <button class="copy-btn" onclick="copyText('sha-text', this)">Copy SHA-256</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>System Requirements</h3>
+          <ul>
+            <li><strong>Processor:</strong> 64-bit x86_64 CPU (2+ cores recommended)</li>
+            <li><strong>Memory:</strong> 4 GB RAM minimum (8 GB recommended)</li>
+            <li><strong>Storage:</strong> 25 GB free disk space</li>
+            <li><strong>Installer Media:</strong> 8 GB or larger USB flash drive</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="repo">
+      <h2 class="section-title">Repository &amp; Beta Channel</h2>
+      <p class="section-sub">Every PaxOS installation comes pre-configured with our signed APT repository for automatic updates in KDE Discover.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Stable APT Repository</h3>
+          <p>Included out of the box in PaxOS 1.0.1 El Capitan:</p>
+          <div class="code-box">
+            <code id="stable-cmd">https://github.io</code>
+            <button class="copy-btn" onclick="copyText('stable-cmd', this)">Copy URL</button>
+          </div>
+          <a class="btn btn-secondary" href="https://github.com">View Source on GitHub</a>
+        </div>
+        <div class="card">
+          <span class="tag-beta">1.1 Emerald Bay Preview</span>
+          <h3>Join the PaxOS Beta Channel</h3>
+          <p>Want to test upcoming features like the new <em>About Computer</em> app and in-house Emerald Bay Light/Dark themes early? Run this in Konsole:</p>
+          <div class="code-box">
+            <code id="beta-cmd">echo "deb [signed-by=/usr/share/keyrings/paxos-archive-keyring.gpg] https://github.io ./" | sudo tee /etc/apt/sources.list.d/paxos-beta.list &amp;&amp; sudo apt update</code>
+            <button class="copy-btn" onclick="copyText('beta-cmd', this)">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="social">
+      <h2 class="section-title">Community &amp; Social</h2>
+      <p class="section-sub">Follow PaxOS development, report issues, or suggest features you want to see in future releases.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>GitHub</h3>
+          <p>Browse packages, release notes, and repository files.</p>
+          <div style="margin-top: 14px;"><a class="btn btn-secondary" href="https://github.com">https://github.com</a></div>
+        </div>
+        <div class="card">
+          <h3>Feature Requests &amp; Bugs</h3>
+          <p>Found a quirk in 1.0.1 or have an idea for 1.1 / 1.2 Morro? Open an issue on GitHub.</p>
+          <div style="margin-top: 14px;"><a class="btn btn-secondary" href="https://github.com">Suggest a Feature</a></div>
+        </div>
+        <div class="card">
+          <h3>Short-Form Showcases</h3>
+          <p>Watch upcoming PaxOS clips, theme previews, and release trailers on YouTube, TikTok, Instagram, and X.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>&copy; 2026 PaxOS. Built on Kubuntu 26.04 LTS &amp; KDE Plasma 6.</footer>
+  <script>
+    function copyText(id, btn) {
+      navigator.clipboard.writeText(document.getElementById(id).innerText).then(() => {
+        const orig = btn.innerText; btn.innerText = "Copied!";
+        setTimeout(() => { btn.innerText = orig; }, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
