@@ -14,15 +14,15 @@ Description: PaxOS About Computer application
  Custom macOS-inspired system information window for PaxOS.
 
 Package: paxos-artwork
-Version: 1.1.0
+Version: 1.1.0~beta2
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: plymouth, sddm, qt-style-kvantum-themes, qml6-module-qt5compat-graphicaleffects
-Filename: ./paxos-artwork_1.1.0_all.deb
-Size: 18014602
-MD5sum: 2b6d63703cd7cff2f410d1ff687fdcde
-SHA1: 327edfb90d4365590496308f5fc6272a67554aea
-SHA256: 5ae5f20cd885e8a4ca0bcbb91940868d8dee3a5dede646790e95cb338db073d3
+Filename: ./paxos-artwork_1.1.0~beta2_all.deb
+Size: 18017016
+MD5sum: 105bc9da9c0a04104639fe48bbe92924
+SHA1: 9303c99dfa814902094e5548aa1d334678fa4ba7
+SHA256: e8f8c5ac640fb9e289147935281a526e52e51edc71305ddab1519a5becd04aba
 Section: x11
 Priority: optional
 Description: PaxOS 1.0 El Capitan artwork, themes, SDDM, fonts, and Plymouth boot splash
