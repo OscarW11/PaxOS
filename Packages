@@ -1,13 +1,28 @@
+Package: paxos-about
+Version: 1.1.1
+Architecture: all
+Maintainer: Oscar <oscar@paxos.local>
+Depends: python3, python3-pyqt6, pciutils
+Filename: ./paxos-about_1.1.1_all.deb
+Size: 6428
+MD5sum: f9021fd185c05fae7d089503943db3c0
+SHA1: 197074c612fae9a5ad891d9b385676d7e3db9d43
+SHA256: 3bc099c1da7818e0ad3926aa6bd3533e9c9da05c082283cb77448f4d48aeb616
+Section: utils
+Priority: optional
+Description: PaxOS About Computer application
+ Custom macOS-inspired system information window for PaxOS.
+
 Package: paxos-artwork
-Version: 1.0.1
+Version: 1.1.0+beta2
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: plymouth, sddm, qt-style-kvantum-themes, qml6-module-qt5compat-graphicaleffects
-Filename: ./paxos-artwork_1.0.1_all.deb
-Size: 16188104
-MD5sum: 21b5e28fdd8a90aacfcbc67761731c86
-SHA1: b840edbd522cc15116ecf5cf32593771bc21e682
-SHA256: a78c29e700ac398f48760cb4bea7c7875a42d03a90a58d18876d754f29868195
+Filename: ./paxos-artwork_1.1.0+beta2_all.deb
+Size: 18017016
+MD5sum: 73cdfd9159ef97eba78788d57630464c
+SHA1: a359cfdbcb81277f971bee5b4a7f5a6987e17a09
+SHA256: ad235c83811b11ba83ccc6a6fff1eb2d3c38489679b3de3e30870f61509ae95a
 Section: x11
 Priority: optional
 Description: PaxOS 1.0 El Capitan artwork, themes, SDDM, fonts, and Plymouth boot splash
@@ -15,18 +30,18 @@ Description: PaxOS 1.0 El Capitan artwork, themes, SDDM, fonts, and Plymouth boo
  wallpapers, community widgets, Google Sans fonts, and PaxOS peace Plymouth splash.
 
 Package: paxos-desktop
-Version: 1.0.1
+Version: 1.1.0
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
-Depends: paxos-artwork, qt-style-kvantum, firefox, steam-installer
-Filename: ./paxos-desktop_1.0.1_all.deb
-Size: 97214
-MD5sum: ba828b51cc2ddd7aa56b7746985dd0fc
-SHA1: 67e20331764c7cc3c231ed3c7760eecfcc8c7732
-SHA256: 0c67c7fe735fbb25a8703a2266e5fca0e8d0836bc008e7c98eef0809f91a4e35
+Depends: paxos-artwork, paxos-about, qt-style-kvantum, firefox, steam-installer
+Filename: ./paxos-desktop_1.1.0_all.deb
+Size: 97272
+MD5sum: 08aa72b0139d02dac2aee23551d501f5
+SHA1: 03bca6834846a2bd69576d19b9427bebda8e0b82
+SHA256: ea1eef4bbe3a4bd5566fdec96ddedb1ae3feda8565ee5bf7a70c5110a349e267
 Section: metapackages
 Priority: optional
-Description: PaxOS 1.0 El Capitan desktop environment and default configuration
- Configures the default PaxOS mid-2010s Plasma desktop layout, light theme,
- Sugar Candy login screen, system branding, and default laptop applications.
+Description: PaxOS 1.1 Emerald Bay desktop environment and default configuration
+ Configures the default PaxOS Plasma 6 desktop layout, in-house Emerald Bay Light/Dark
+ themes, About Computer application, Sugar Candy login screen, and system branding.
 
