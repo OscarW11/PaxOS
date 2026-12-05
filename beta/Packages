@@ -1,13 +1,13 @@
 Package: paxos-about
-Version: 1.1.0
+Version: 1.1.1
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: python3, python3-pyqt6, pciutils
-Filename: ./paxos-about_1.1.0_all.deb
-Size: 6022
-MD5sum: 2b096bcf68c066cdd91d1a27c1a981c0
-SHA1: 8742bdce39c89a962fd659abb224e77665845e2d
-SHA256: 1d59f7aa0b6076ff0a0b71661fef20d5fb32b498e9b6d4d5321244600d44e149
+Filename: ./paxos-about_1.1.1_all.deb
+Size: 6428
+MD5sum: f9021fd185c05fae7d089503943db3c0
+SHA1: 197074c612fae9a5ad891d9b385676d7e3db9d43
+SHA256: 3bc099c1da7818e0ad3926aa6bd3533e9c9da05c082283cb77448f4d48aeb616
 Section: utils
 Priority: optional
 Description: PaxOS About Computer application
