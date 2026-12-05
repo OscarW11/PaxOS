@@ -41,6 +41,65 @@
     .tag-beta { display: inline-block; background: rgba(69, 173, 94, 0.18); color: #6ee787; border: 1px solid rgba(69, 173, 94, 0.35); font-size: 0.76rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
     footer { border-top: 1px solid rgba(255, 255, 255, 0.22); text-align: center; padding: 32px 20px; color: #ffffff; font-weight: 500; font-size: 0.9rem; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 3px 12px rgba(0, 0, 0, 0.9); }
     @media (max-width: 540px) { .dock-nav a { color: #ffffff; text-decoration: none; font-weight: 600; font-size: 1.02rem; padding: 15px 34px; transition: background 0.18s ease; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); } }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #eef1f5;
+        --card: rgba(255, 255, 255, 0.80);
+        --card-border: rgba(0, 0, 0, 0.10);
+        --text: #141619;
+        --muted: #4b5560;
+      }
+      .version-badge {
+        color: #141619;
+        background: rgba(255, 255, 255, 0.76);
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        text-shadow: none;
+      }
+      .dock-nav {
+        background: rgba(255, 255, 255, 0.82);
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+      }
+      .dock-nav a {
+        color: #141619;
+        text-shadow: none;
+      }
+      .dock-nav a + a {
+        border-left: 1px solid rgba(0, 0, 0, 0.10);
+      }
+      .dock-nav a:hover {
+        background: rgba(0, 0, 0, 0.06);
+      }
+      .card {
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+      }
+      .btn-secondary {
+        color: #141619;
+        background: rgba(0, 0, 0, 0.06);
+        border: 1px solid rgba(0, 0, 0, 0.12);
+      }
+      .btn-secondary:hover {
+        background: rgba(0, 0, 0, 0.11);
+      }
+      .code-box {
+        background: rgba(240, 243, 247, 0.92);
+        border: 1px solid rgba(0, 0, 0, 0.10);
+        color: #1c2228;
+      }
+      .copy-btn {
+        background: rgba(0, 0, 0, 0.08);
+        color: #141619;
+      }
+      .copy-btn:hover {
+        background: rgba(0, 0, 0, 0.15);
+      }
+      .tag-beta {
+        background: rgba(33, 122, 56, 0.14);
+        color: #1b6930;
+        border: 1px solid rgba(33, 122, 56, 0.30);
+      }
+    }
   </style>
 </head>
 <body>
