@@ -1,27 +1,27 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Sat, 05 Dec 2026 13:54:53 +0000
+Date: Sat, 05 Dec 2026 14:44:42 +0000
 MD5Sum:
- 09706fab3e2a9dc59ff5c3b4c1e439d7             1856 Packages
- d47aaa99a0143e2c92d46a3164858069              953 Packages.gz
- a9245663bc1ed4990104cb32a72393f7               38 Release
+ a0a434dd717e7cdd28fef0bf65b98d28             1856 Packages
+ f6d2937c7ae46ccb9dec80bddbefc2c0              952 Packages.gz
+ 1c2c8f5bc1416ce4bc645e8cbda55dce               38 Release
 SHA1:
- 19cae94228e8dfa2268742184650588cb449234a             1856 Packages
- 6e5260b3511f71883ec8a4f45b2ebb795d0c83b9              953 Packages.gz
- 693ef3be56e71c169b83e8e7f3d0884704b43fc3               38 Release
+ a2b857c5eadde04d129323ef66c1b01f68daf9ed             1856 Packages
+ cb4af2885b2a68631b0051a746b61363f8e465f7              952 Packages.gz
+ dda764d001f054ea265b9505315def49d93d3384               38 Release
 SHA256:
- 7db4f338ee6bd422f1bb1d26ad0511f6addf0adadc3b1613623c6d04d0d25256             1856 Packages
- 3e5829706575e776bcdfe1e509ae73ced59a36c5e07fd26098055daad37c08ec              953 Packages.gz
- d4b7af69440bd4cf0a7cabf5193216bbad9101891be9dae60b91d0d36d242115               38 Release
+ 9e8931c609c23eab6572b5e38aa16e01cdc02829396ff498f001dcec1d5520c6             1856 Packages
+ 2e9151dcb4f9cb9d02a3f7f9551156df96729736b5b31f6445aa9419ec15f599              952 Packages.gz
+ 653265bd17d3015912125e1f9f6c4e07ea3bb4e63a3bf75a194fd8aae2a49935               38 Release
 SHA512:
- 1869425cc08434106e5bd2f9e1a83d4c461350a87faaee942524c1bd700fb178e677bf992fda57800f1086b72559d00108ac30c302850b30470417b24167a8cd             1856 Packages
- d92060d151d18b91b5c5aafe6d1b650b71491fb1dcdcc4ba5856eb504dcf09a2248837fb1b92fd282489a71e230830cb5b5365d4f7fcaf0ac9a2897c871500eb              953 Packages.gz
- a8db3be643cfcc3710939bda8761fe8107b5e60656b6d6bf0a5c4c76ed2c1189398c79ad12eebfeb09171707b0e345403dddf5566de1972fba1fe8cb74780a2d               38 Release
+ 9132ccc9582dc9067c27194777d3a4e90771fa2f1a914cf5ee10cca71fae75d218fd8dc6a7b7926c9fb1b154c435ab38ee305cc5aa866dc7ac5771c56ff0be2c             1856 Packages
+ a413ca9a762bbdd0f7d15655ef37e374ef5f94f09d7c517e59ab7708c489a1b667383b9fbf67692dcbccca33279ec031541b0f290922a27996f36d8a47eea2ba              952 Packages.gz
+ 723456c3bfb1325f8a3ddfa87a354345aa69e73836483362f9ff470770e0e59e95c674a809d0e73b5029ef487709a8792f7c5b7413cb3f3e1e025ffdcb45d62b               38 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSbf54oyk7Mj36ZK2RgJDsuxRAkMwUCaxQXrQAKCRBgJDsuxRAk
-M92yAP9nOD9iwgDDdfZTUWHjpGQjMHV2kLL0tAPIaiFVC5P9vAEA2ciC8V2PbTR0
-88geMh1Mz+bXWdzvhP5Wamh+w6jILgY=
-=lOJL
+iHUEARYKAB0WIQSbf54oyk7Mj36ZK2RgJDsuxRAkMwUCaxQjWgAKCRBgJDsuxRAk
+M3uxAP0RfQ1driMPQeQw1avL+jA83PQ9a++JnaBjqE1VbaceEQD+NsZ9kHHDWN95
+cLc2vJ+dJxiPLSW36WCpNawMfWXJTgE=
+=Rv3Y
 -----END PGP SIGNATURE-----
