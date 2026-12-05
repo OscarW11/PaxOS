@@ -14,15 +14,15 @@ Description: PaxOS About Computer application
  Custom macOS-inspired system information window for PaxOS.
 
 Package: paxos-artwork
-Version: 1.1.2
+Version: 1.1.3
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: plymouth, sddm, qt-style-kvantum-themes, qml6-module-qt5compat-graphicaleffects
-Filename: ./paxos-artwork_1.1.2_all.deb
-Size: 18017102
-MD5sum: 696871af92f3121a914872621da7ded9
-SHA1: d9594e529c7958910cb1d27c18387c52b59f2ffc
-SHA256: d2fe854950b0af58da5b3002074ec1a23d67041c0866e5e2ac3cac2f4ed7e098
+Filename: ./paxos-artwork_1.1.3_all.deb
+Size: 18016568
+MD5sum: f6f8d8e4d2c581ca98cf12e93b92765a
+SHA1: ed5ec3c63821f3dafc91f4ac94f604dfad0cc835
+SHA256: 75fa4d594077a053a07ac0a437482b03fd90a3363a32b5ca794309b4891c1487
 Section: x11
 Priority: optional
 Description: PaxOS 1.0 El Capitan artwork, themes, SDDM, fonts, and Plymouth boot splash
@@ -30,15 +30,15 @@ Description: PaxOS 1.0 El Capitan artwork, themes, SDDM, fonts, and Plymouth boo
  wallpapers, community widgets, Google Sans fonts, and PaxOS peace Plymouth splash.
 
 Package: paxos-desktop
-Version: 1.1.2
+Version: 1.1.3
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: paxos-artwork, paxos-about, qt-style-kvantum, firefox, steam-installer
-Filename: ./paxos-desktop_1.1.2_all.deb
-Size: 97764
-MD5sum: 1e6b51c111bb461991d27df8b95fac5b
-SHA1: fbb0172d8462f2159f3eaad4d22067b78b74bbe8
-SHA256: fca618a452a4928d89158d4be046c95d303a91ddf04b9d24c1c779e7c413e9cc
+Filename: ./paxos-desktop_1.1.3_all.deb
+Size: 97972
+MD5sum: 057243b9da541b4253ba0ced8e9ebcc6
+SHA1: 68fee6e8b712fcc526df25ccfc998cb39dbef020
+SHA256: 5c96dbf46e327927ba61597242afae6047c6ca2d7d3c011f1a8d09bdec568e17
 Section: metapackages
 Priority: optional
 Description: PaxOS 1.1 Emerald Bay desktop environment and default configuration
