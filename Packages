@@ -1,13 +1,13 @@
 Package: paxos-about
-Version: 1.1.10
+Version: 1.1.11
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: python3, python3-pyqt6, pciutils
-Filename: ./paxos-about_1.1.10_all.deb
+Filename: ./paxos-about_1.1.11_all.deb
 Size: 19582
-MD5sum: 5a0e9affca049d09d0638316b1d1824c
-SHA1: 07e2a9a1a277d1b84fcd02b4cdce9f3abeb1f8d7
-SHA256: ca95d1571e3d853236be4a97b2c29172f987c7c87eb506e9a622904cce617ec6
+MD5sum: 7c53aa7d12897adf770b09eefb2084e3
+SHA1: d0777907e34c51cfa7a3c0e808e790d0bb8f159b
+SHA256: 70a61415a9f70f642de9697e16d133fd933b280807112b81a8e1e751624dff92
 Section: utils
 Priority: optional
 Description: PaxOS About Computer application
@@ -19,10 +19,10 @@ Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: plymouth, sddm, qt-style-kvantum-themes, qml6-module-qt5compat-graphicaleffects
 Filename: ./paxos-artwork_1.1.11_all.deb
-Size: 18014230
-MD5sum: 48c7f571381936d6b271a343ec7de264
-SHA1: 6a8a1e10da6650b8a0210c9075b1b0a1206a7c15
-SHA256: 0273c52426567dd13beb6661c2f973edbbed8ef65673c3890bb8c04dfd279c55
+Size: 18014146
+MD5sum: d51695a987500e55bc440b3118a2d880
+SHA1: 3922f28bf725519d3b369ea4379f4c0de62a32e7
+SHA256: e8aef444c3fa476435664d23f5909b83fa46f103cffd5ccc353fc7dc903b83d6
 Section: x11
 Priority: optional
 Description: PaxOS 1.1 Emerald Bay artwork, themes, SDDM, fonts, and Plymouth boot splash
@@ -37,9 +37,9 @@ Depends: paxos-artwork, paxos-about, qt-style-kvantum, firefox, steam-installer
 Recommends: refind
 Filename: ./paxos-desktop_1.1.11_all.deb
 Size: 97936
-MD5sum: 8127e9fdd556454f9042455edec65de6
-SHA1: 5c86cc36837ff6b1c8780d4f2de40da299987767
-SHA256: 3769b6e2d843725669df3f8afb5bace20ff8123c8783f98ff3576e845d1c4bac
+MD5sum: d92bda477207f2ade888ece84b37c11a
+SHA1: 9d9ec289c8039a155c8fb243f0dbccb44371b23d
+SHA256: 7af212e9847c06f23e6968dd863a15b6528f7701ff3071c0b465a55863fd1234
 Section: metapackages
 Priority: optional
 Description: PaxOS 1.1 Emerald Bay desktop environment and default configuration
