@@ -35,6 +35,10 @@
     .btn:hover { background: var(--accent-hover); }
     .btn-secondary { background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.15); }
     .btn-secondary:hover { background: rgba(255, 255, 255, 0.15); }
+    .btn-youtube { background: #ff0033; border: 1px solid #3b3b3b; }
+    .btn-youtube:hover { background: #e5002e; }
+    .btn-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); filter: brightness(1.12); border: 1px solid #3b3b3b; }
+    .btn-instagram:hover { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); filter: brightness(1.05)}
     .code-box { background: #0a0c0e; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 11px; padding: 12px 14px; font-family: "JetBrains Mono", monospace; font-size: 0.82rem; color: #dce3ea; overflow-x: auto; margin: 12px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .copy-btn { background: rgba(255, 255, 255, 0.1); color: #fff; border: none; border-radius: 7px; padding: 6px 10px; font-size: 0.78rem; font-weight: 600; cursor: pointer; flex-shrink: 0; }
     .copy-btn:hover { background: rgba(255, 255, 255, 0.2); }
@@ -184,8 +188,10 @@
         <div class="card">
           <h3>Showcases & Teasers</h3>
           <p>Watch upcoming PaxOS clips, theme previews, and release trailers on YouTube and Instagram.</p>
-          <div style="margin-top: 14px;"><a class="btn btn-secondary" href="https://youtube.com/@PaxOS-official">Youtube</a></div>
-          <div style="margin-top: 14px;"><a class="btn btun-secondary" href="httpos://instagram.com/paxos_official">Instagram</a></div>
+          <div style="margin-top: 14px;">
+            <b class="btn btn-youtube" href="https://youtube.com/@PaxOS-official">Youtube</b>
+            <a class="btn btn-instagram" href="https://instagram.com/paxos_official">Instagram</a>
+          </div>
         </div>
       </div>
     </section>
