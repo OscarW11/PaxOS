@@ -11,7 +11,7 @@
     :root { --bg: #0f1113; --card: rgba(15, 18, 22, 0.80); --card-border: rgba(255, 255, 255, 0.12); --text: #f3f5f7; --muted: #a6aeb6; --accent: #3b82f6; --accent-hover: #2563eb; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; background: linear-gradient(180deg, rgba(10, 14, 20, 0.25) 0%, rgba(10, 14, 20, 0.35) 100%), url("hero-el-capitan.jpg") center center / cover no-repeat fixed; color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    body { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; background: linear-gradient(180deg, rgba(10, 14, 20, 0.25) 0%, rgba(10, 14, 20, 0.35) 100%), url("hero-emerald-bay-dark.jpg") center center / cover no-repeat fixed; color: var(--text); line-height: 1.6; overflow-x: hidden; }
     .hero { position: relative; min-height: 100vh; width: 100%; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 64px 20px 26px; text-align: center; }
     .hero-brand { max-width: 780px; margin-top: 2vh; }
     .hero-logo { width: min(560px, 84vw); height: auto; filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35)); }
@@ -109,7 +109,7 @@
       <p class="hero-slogan">A New Way to Experience Your Computer</p>
     </div>
     <div class="hero-bottom">
-      <div class="version-badge">Current Version 1.0.1 El Capitan</div>
+      <div class="version-badge">Current Version 1.1 Emerald Bay</div>
       <nav class="dock-nav" aria-label="Primary">
         <a href="#social">Social</a>
         <a href="#downloads">Downloads</a>
@@ -123,7 +123,7 @@
       <p class="section-sub">Built on Kubuntu 26.04 LTS (Resolute) with KDE Plasma 6, frosted desktop styling, and seamless rolling updates.</p>
       <div class="grid-2">
         <div class="card">
-          <h3>PaxOS 1.0.1 — El Capitan</h3>
+          <h3>PaxOS 1.1 — Emerald Bay</h3>
           <p>64-bit PC / Laptop ISO Image (6.5 GiB)</p>
           <div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px;">
             <a class="btn" href="https://sourceforge.net/projects/paxos/files/latest/download">Download ISO (6.5 GiB)</a>
@@ -151,7 +151,7 @@
       <div class="grid-2">
         <div class="card">
           <h3>Stable APT Repository</h3>
-          <p>Included out of the box in PaxOS 1.0.1 El Capitan:</p>
+          <p>Included out of the box in PaxOS 1.1 Emerald Bay:</p>
           <div class="code-box">
             <code id="stable-cmd">https://github.com/OscarW11/PaxOS</code>
             <button class="copy-btn" onclick="copyText('stable-cmd', this)">Copy URL</button>
@@ -159,12 +159,10 @@
           <a class="btn btn-secondary" href="https://github.com/OscarW11/PaxOS">View Source on GitHub</a>
         </div>
         <div class="card">
-          <span class="tag-beta">1.1 Emerald Bay Preview</span>
           <h3>Join the PaxOS Beta Channel</h3>
           <p>Want to test upcoming features like the new <em>About Computer</em> app and in-house Emerald Bay Light/Dark themes early? Run this in Konsole:</p>
           <div class="code-box">
-            <code id="beta-cmd">echo "deb [signed-by=/usr/share/keyrings/paxos-archive-keyring.gpg] https://github.io ./" | sudo tee /etc/apt/sources.list.d/paxos-beta.list &amp;&amp; sudo apt update</code>
-            <button class="copy-btn" onclick="copyText('beta-cmd', this)">Copy</button>
+            <span style="color: #e6ece8; font-weight: 500;">Open <strong>About Computer</strong> &rarr; <strong>Updates</strong>, select the <strong>Beta</strong> channel, and click <strong>Apply</strong>.</span>
           </div>
         </div>
       </div>
@@ -180,7 +178,7 @@
         </div>
         <div class="card">
           <h3>Feature Requests &amp; Bugs</h3>
-          <p>Found a quirk in 1.0.1 or have an idea for 1.1 or 1.2? Open an issue on GitHub.</p>
+          <p>Found a quirk in 1.1 or have an idea for 1.2 Morro? Open an issue on GitHub.</p>
           <div style="margin-top: 14px;"><a class="btn btn-secondary" href="https://github.com/OscarW11/PaxOS">Suggest a Feature</a></div>
         </div>
         <div class="card">
