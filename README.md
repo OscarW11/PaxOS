@@ -1,6 +1,6 @@
 # PaxOS 1.1 — Emerald Bay
 
-![Banner](PaxOS-Banner.png)
+![Banner](PaxOS-Bannerv2.png)
 
 **PaxOS** is a macOS-inspired Linux distribution built on Kubuntu 26.04 LTS (Resolute) with KDE Plasma 6, in-house Emerald Bay Light & Dark themes, dynamic day/night wallpapers, and a built-in **About Computer** updater.
 
