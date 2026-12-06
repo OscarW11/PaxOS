@@ -1,28 +1,28 @@
 Package: paxos-about
-Version: 1.1.16
+Version: 1.1.17
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: python3, python3-pyqt6, pciutils
-Filename: ./paxos-about_1.1.16_all.deb
+Filename: ./paxos-about_1.1.17_all.deb
 Size: 19582
-MD5sum: 8448077589e2b3df347887dabcd1b31d
-SHA1: 1d9cbf9e499a8bf7690212a9b02a10e35d2936a5
-SHA256: 84226d4227a70b6e3eed861c879390ce5f2637eb4afe2aec598b66e496bc6dbc
+MD5sum: 746998a4aef60604630d63cd51ee3c46
+SHA1: 057cf9f41cf2ed18680d71ebfe01d1f635bd6fa2
+SHA256: 2da4b81ee4774b26ebbf198c1476985a4ab445faf67185d57f2ed18a921f83a4
 Section: utils
 Priority: optional
 Description: PaxOS About Computer application
  Custom macOS-inspired system information window for PaxOS.
 
 Package: paxos-artwork
-Version: 1.1.16
+Version: 1.1.17
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: plymouth, sddm, qt-style-kvantum-themes, qml6-module-qt5compat-graphicaleffects
-Filename: ./paxos-artwork_1.1.16_all.deb
-Size: 18007696
-MD5sum: 0df32426aff95dc3de4c00b63e35fd70
-SHA1: a160ed6966ff377ee14d2fbfa6bb878789d01245
-SHA256: 9ae3c2ed2b0785010989711dc11ac58e66ba278edefb62d9adf5a2e7be30002f
+Filename: ./paxos-artwork_1.1.17_all.deb
+Size: 18007698
+MD5sum: 24c8377352c529d639b7edb3b99046f4
+SHA1: ed82879ecbda07323004ab39395ab39aa2e0de40
+SHA256: 412f3e22acf0c584cec3a739b5784cb60ecb979425c95095e814d5e5bd25a057
 Section: x11
 Priority: optional
 Description: PaxOS 1.1 Emerald Bay artwork, themes, SDDM, fonts, and Plymouth boot splash
@@ -30,15 +30,15 @@ Description: PaxOS 1.1 Emerald Bay artwork, themes, SDDM, fonts, and Plymouth bo
  wallpapers, community widgets, Google Sans fonts, and PaxOS peace Plymouth splash.
 
 Package: paxos-desktop
-Version: 1.1.16
+Version: 1.1.17
 Architecture: all
 Maintainer: Oscar <oscar@paxos.local>
 Depends: paxos-artwork, paxos-about, qt-style-kvantum, firefox, steam-installer
-Filename: ./paxos-desktop_1.1.16_all.deb
-Size: 97976
-MD5sum: 91b5b0641d562b140061aef24616660a
-SHA1: 3ba73c647de4778b50d38542239947ce68abb894
-SHA256: 2a6b40a21eb9402dc1f3e1767951b01dda1628d86fe26182a52c394a63e0f5c6
+Filename: ./paxos-desktop_1.1.17_all.deb
+Size: 98110
+MD5sum: 57e55cb1a8eb5abf7590ee0408cbe8e3
+SHA1: 75b9a496ed706057cee30bbd9c857d4b64261c27
+SHA256: f94e0ea4a2a2064eafc9d411ca559c180cc40d5219b57dadff8edac0efd0d2ef
 Section: metapackages
 Priority: optional
 Description: PaxOS 1.1 Emerald Bay desktop environment and default configuration
