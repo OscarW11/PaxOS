@@ -12,16 +12,30 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; background: linear-gradient(180deg, rgba(10, 14, 20, 0.25) 0%, rgba(10, 14, 20, 0.35) 100%), url("hero-emerald-bay-dark.jpg") center center / cover no-repeat fixed; color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    .version-badge-mobile { font-family: "JetBrains Mono", monospace; font-size: 0.92rem; font-weight: 500; color: #fff; background: rgba(18, 20, 24, 0.52); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.18); padding: 6px 16px; border-radius: 999px; }
     .hero { position: relative; min-height: 100vh; width: 100%; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 64px 20px 26px; text-align: center; }
     .hero-brand { max-width: 780px; margin-top: 2vh; }
     .hero-logo { width: min(560px, 84vw); height: auto; filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35)); }
     .hero-slogan { margin-top: 14px; font-size: clamp(1.1rem, 2.5vw, 1.65rem); font-weight: 500; color: #fff; text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65); }
     .hero-bottom { display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; }
-    .version-badge { font-family: "JetBrains Mono", monospace; font-size: 0.92rem; font-weight: 500; color: #fff; background: rgba(18, 20, 24, 0.52); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.18); padding: 6px 16px; border-radius: 999px; }
-    .dock-nav { display: inline-flex; background: rgba(18, 20, 24, 0.56); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-radius: 16px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42); overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.18); }
-    .dock-nav a { color: #ffffff; text-decoration: none; font-weight: 600; font-size: 1.02rem; padding: 15px 34px; transition: background 0.18s ease; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); }
-    .dock-nav a + a { border-left: 1px solid rgba(255, 255, 255, 0.14); }
-    .dock-nav a:hover { background: rgba(255, 255, 255, 0.12); }
+    @media (max-width: 768px) {
+      .dock-nav {
+        display: none !important;
+      }
+
+      .mobile-menu { display: block; position: fixed; top: 16px; left: 16px; z-index: 1000; }
+    }
+    
+    @media (min-width: 769px) { 
+      .mobile-menu { display: none !important; }
+      .version-badge-mobile { display: none !important; }
+      .version-badge { font-family: "JetBrains Mono", monospace; font-size: 0.92rem; font-weight: 500; color: #fff; background: rgba(18, 20, 24, 0.52); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.18); padding: 6px 16px; border-radius: 999px; }
+      .dock-nav { display: inline-flex; background: rgba(18, 20, 24, 0.56); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-radius: 16px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42); overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.18);}
+      .dock-nav a { color: #ffffff; text-decoration: none; font-weight: 600; font-size: 1.02rem; padding: 15px 34px; transition: background 0.18s ease; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); }
+      .dock-nav a + a { border-left: 1px solid rgba(255, 255, 255, 0.14); }
+      .dock-nav a:hover { background: rgba(255, 255, 255, 0.12); }
+    }
+    
     .container { max-width: 1040px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-direction: column; gap: 64px; }
     .section-title { font-size: 1.85rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; color: #ffffff; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 4px 16px rgba(0, 0, 0, 0.9); }
     .section-sub { color: #d4dce4; font-weight: 400; margin-bottom: 24px; font-size: 1.02rem; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 3px 14px rgba(0, 0, 0, 0.92); }
@@ -35,13 +49,13 @@
     .btn:hover { background: var(--accent-hover); }
     .btn-secondary { background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.15); }
     .btn-secondary:hover { background: rgba(255, 255, 255, 0.15); }
-    .btn-youtube { background: #ff0033; border: 1px solid #3b3b3b; width: 121px; text-align: center; }
+    .btn-youtube { background: #ff0033; border: 1px solid #3b3b3b; width: 121px; }
     .btn-youtube:hover { background: #e5002e; }
-    .btn-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); filter: brightness(1.12); border: 1px solid #3b3b3b; width: 121px; text-align: center; }
+    .btn-instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); filter: brightness(1.12); border: 1px solid #3b3b3b; width: 121px; }
     .btn-instagram:hover { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); filter: brightness(1.05)}
-    .btn-tiktok { background: #0f0f0f; border: linear-gradient(45deg, #25f4ee 0%, #fe2c55 100%); width: 121px; text-align: center; }
+    .btn-tiktok { background: #0f0f0f; border: linear-gradient(45deg, #25f4ee 0%, #fe2c55 100%); width: 121px; }
     .btn-tiktok:hover {background: #1f1f1f; }
-    .btn-twitter { background: #000000; border: #ffffff; width: 121px; text-align: center; }
+    .btn-twitter { background: #000000; border: #ffffff; width: 121px; }
     .btn-twitter:hover { background: #1f1f1f; }
     .code-box { background: #0a0c0e; border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 11px; padding: 12px 14px; font-family: "JetBrains Mono", monospace; font-size: 0.82rem; color: #dce3ea; overflow-x: auto; margin: 12px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .copy-btn { background: rgba(255, 255, 255, 0.1); color: #fff; border: none; border-radius: 7px; padding: 6px 10px; font-size: 0.78rem; font-weight: 600; cursor: pointer; flex-shrink: 0; }
@@ -49,7 +63,6 @@
     .tag-beta { display: inline-block; background: rgba(69, 173, 94, 0.18); color: #6ee787; border: 1px solid rgba(69, 173, 94, 0.35); font-size: 0.76rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
     footer { border-top: 1px solid rgba(255, 255, 255, 0.22); text-align: center; padding: 32px 20px; color: #ffffff; font-weight: 500; font-size: 0.9rem; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 3px 12px rgba(0, 0, 0, 0.9); }
     @media (max-width: 540px) { .dock-nav a { color: #ffffff; text-decoration: none; font-weight: 600; font-size: 1.02rem; padding: 15px 34px; transition: background 0.18s ease; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); } }
-
 
     @media (prefers-color-scheme: light) {
       :root {
@@ -62,26 +75,43 @@
       body {
         background: url("hero-emerald-bay-light.jpg") center center / cover no-repeat fixed;
       }
-      .version-badge {
-        color: #141619;
-        background: rgba(255, 255, 255, 0.62);
-        border: 1px solid rgba(0, 0, 0, 0.12);
-        text-shadow: none;
-      }
-      .dock-nav {
-        background: rgba(255, 255, 255, 0.66);
-        border: 1px solid rgba(0, 0, 0, 0.12);
-        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
-      }
-      .dock-nav a {
-        color: #141619;
-        text-shadow: none;
-      }
-      .dock-nav a + a {
-        border-left: 1px solid rgba(0, 0, 0, 0.10);
-      }
-      .dock-nav a:hover {
-        background: rgba(0, 0, 0, 0.06);
+      @media (max-width: 768px) {
+        .version-badge {
+          display: none !important;
+        }
+
+        .version-badge-mobile {
+          color: #141619;
+          background: rgba(255, 255, 255, 0.62);
+          border: 1px solid rgba(0, 0, 0, 0.12);
+          text-shadow: none;
+        }
+      }      
+      @media (min-width: 769px) { 
+        .version-badge-mobile {
+          display: none !important;
+        }
+        .version-badge {
+          color: #141619;
+          background: rgba(255, 255, 255, 0.62);
+          border: 1px solid rgba(0, 0, 0, 0.12);
+          text-shadow: none;
+        }
+        .dock-nav {
+          background: rgba(255, 255, 255, 0.66);
+          border: 1px solid rgba(0, 0, 0, 0.12);
+          box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+        }
+        .dock-nav a {
+          color: #141619;
+          text-shadow: none;
+        }
+        .dock-nav a + a {
+          border-left: 1px solid rgba(0, 0, 0, 0.10);
+        }
+        .dock-nav a:hover {
+          background: rgba(0, 0, 0, 0.06);
+        }
       }
       .card {
         box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
@@ -113,20 +143,30 @@
       }
     }
   </style>
-  <script src="https://jsdelivr.net"></script>
 </head>
 <body>
+  <details class="mobile-menu">
+    <summary>&#9776; Menu</summary>
+    <ul>
+      <li><a href="#downloads">Downloads</a></li>
+      <li><a href="#repo">Repo</a></li>
+      <li><a href="#social">Social</a></li>
+      <li><a href="#changelog">Changelog</a></li>
+    </ul>
+  </details>
   <header class="hero">
     <div class="hero-brand">
+      <div class="version-badge-mobile">Current Version 1.1 Emerald Bay</div>
       <img src="paxos-logo-text.png" alt="PaxOS" class="hero-logo" />
       <p class="hero-slogan">A New Way to Experience Your Computer</p>
     </div>
     <div class="hero-bottom">
       <div class="version-badge">Current Version 1.1 Emerald Bay</div>
       <nav class="dock-nav" aria-label="Primary">
-        <a href="#social">Social</a>
         <a href="#downloads">Downloads</a>
         <a href="#repo">Repo</a>
+        <a href="#social">Social</a>
+        <a href="#changelog">Changelog</a>
       </nav>
     </div>
   </header>
@@ -187,7 +227,7 @@
         <div class="card">
           <h3>GitHub</h3>
           <p>Browse packages, release notes, and repository files.</p>
-          <div style="margin-top: 14px;"><a class="btn btn-secondary" href="https://github.com/OscarW11/PaxOS">https://github.com/OscarW11/PaxOS</a></div>
+          <div style="margin-top: 14px;"><a class="btn btn-secondary" href="https://github.com/OscarW11/PaxOS">GitHub</a></div>
         </div>
         <div class="card">
           <h3>Feature Requests &amp; Bugs</h3>
@@ -203,6 +243,22 @@
             <a class="btn btn-tiktok" style="text-align: center; justify-content: center;" href="https://tiktok.com">TikTok</a>
             <a class="btn btn-twitter" style="text-align: center; justify-content: center;" href="https://x.com"><b>X<b></a>
           </div>
+        </div>
+      </div>
+    </section>
+    <section id="changelog">
+      <h2 class="section-title">Changelog</h2>
+      <p class="section-sub">Read the current Changelog here.</p>
+      <div class="grid">
+        <div class="card" id="changelog-content" style="white-space: pre-wrap;">
+        
+        <script>
+          fetch('./changelog.txt')
+            .then(res => res.text())
+            .then(text => {
+              document.getElementById('changelog-content').textContent = text;
+            })
+        </script>
         </div>
       </div>
     </section>
