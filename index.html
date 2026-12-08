@@ -250,18 +250,18 @@
       <h2 class="section-title">Changelog</h2>
       <p class="section-sub">Read the current Changelog here.</p>
       <div class="grid">
-        <div class="card" id="changelog-content" style="white-space: pre-wrap;">
-        
-        <script>
-          fetch('./changelog.txt')
-            .then(res => res.text())
-            .then(text => {
-              document.getElementById('changelog-content').textContent = text;
-            })
-        </script>
+        <div class="card" id="changelog-content" style="white-space: pre-wrap; font-weight: normal;">
+          Loading...
         </div>
       </div>
     </section>
+    <script>
+      fetch('./changelog.txt')
+        .then(res => res.text())
+        .then(text => {
+          document.getElementById('changelog-content').textContent = text;
+        })
+    </script>
   </main>
   <footer>&copy; 2026 PaxOS. Built on Kubuntu 26.04 LTS &amp; KDE Plasma 6.</footer>
   <script>
