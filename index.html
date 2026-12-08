@@ -12,7 +12,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; background: linear-gradient(180deg, rgba(10, 14, 20, 0.25) 0%, rgba(10, 14, 20, 0.35) 100%), url("hero-emerald-bay-dark.jpg") center center / cover no-repeat fixed; color: var(--text); line-height: 1.6; overflow-x: hidden; }
-    .version-badge-mobile { font-family: "JetBrains Mono", monospace; font-size: 0.92rem; font-weight: 500; color: #fff; background: rgba(18, 20, 24, 0.52); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.18); padding: 6px 16px; border-radius: 999px; }
+    .version-badge-mobile { font-family: "JetBrains Mono", monospace; font-size: 0.92rem; font-weight: 500; color: #fff; background: rgba(18, 20, 24, 0.52); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.18); padding: 6px 6px; border-radius: 999px; width: 300px; align-self: center; margin: 0 auto; }
     .hero { position: relative; min-height: 100vh; width: 100%; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 64px 20px 26px; text-align: center; }
     .hero-brand { max-width: 780px; margin-top: 2vh; }
     .hero-logo { width: min(560px, 84vw); height: auto; filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35)); }
@@ -22,10 +22,78 @@
       .dock-nav {
         display: none !important;
       }
+      .version-badge {
+        display: none !important;
+      }
 
-      .mobile-menu { display: block; position: fixed; top: 16px; left: 16px; z-index: 1000; }
+      .mobile-menu {
+        position: fixed;
+        top: 16px;
+        left: 16px;
+        z-index: 1000;
+      }
+
+      .mobile-menu-btn {
+        cursor: pointer;
+        padding: 9px 18px;
+        font-family: inherit;
+        font-weight: 600;
+        font-size: 0.94rem;
+        color: var(--text);
+        background: var(--card);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid var(--card-border);
+        border-radius: 999px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+
+      .mobile-menu-btn:active {
+        transform: scale(0.96);
+      }
+
+      .mobile-dropdown {
+        list-style: none;
+        margin: 8px 0 0;
+        padding: 6px;
+        min-width: 175px;
+        background: var(--card);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid var(--card-border);
+        border-radius: 16px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-6px) scale(0.96);
+        transform-origin: top left;
+        transition: opacity 0.18s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.18s;
+      }
+
+      .mobile-menu.open .mobile-dropdown {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0) scale(1);
+      }
+
+      .mobile-dropdown li a {
+        display: block;
+        padding: 9px 14px;
+        border-radius: 10px;
+        color: var(--text);
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.94rem;
+        transition: background 0.15s ease;
+      } 
+
+      .mobile-dropdown li a:hover,
+      .mobile-dropdown li a:active {
+        background: rgba(69, 173, 94, 0.22);
+      }
     }
-    
     @media (min-width: 769px) { 
       .mobile-menu { display: none !important; }
       .version-badge-mobile { display: none !important; }
@@ -64,6 +132,7 @@
     footer { border-top: 1px solid rgba(255, 255, 255, 0.22); text-align: center; padding: 32px 20px; color: #ffffff; font-weight: 500; font-size: 0.9rem; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 3px 12px rgba(0, 0, 0, 0.9); }
     @media (max-width: 540px) { .dock-nav a { color: #ffffff; text-decoration: none; font-weight: 600; font-size: 1.02rem; padding: 15px 34px; transition: background 0.18s ease; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); } }
 
+   
     @media (prefers-color-scheme: light) {
       :root {
         --bg: #eef1f5;
@@ -75,43 +144,32 @@
       body {
         background: url("hero-emerald-bay-light.jpg") center center / cover no-repeat fixed;
       }
-      @media (max-width: 768px) {
-        .version-badge {
-          display: none !important;
-        }
-
-        .version-badge-mobile {
-          color: #141619;
-          background: rgba(255, 255, 255, 0.62);
-          border: 1px solid rgba(0, 0, 0, 0.12);
-          text-shadow: none;
-        }
-      }      
-      @media (min-width: 769px) { 
-        .version-badge-mobile {
-          display: none !important;
-        }
-        .version-badge {
-          color: #141619;
-          background: rgba(255, 255, 255, 0.62);
-          border: 1px solid rgba(0, 0, 0, 0.12);
-          text-shadow: none;
-        }
-        .dock-nav {
-          background: rgba(255, 255, 255, 0.66);
-          border: 1px solid rgba(0, 0, 0, 0.12);
-          box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
-        }
-        .dock-nav a {
-          color: #141619;
-          text-shadow: none;
-        }
-        .dock-nav a + a {
-          border-left: 1px solid rgba(0, 0, 0, 0.10);
-        }
-        .dock-nav a:hover {
-          background: rgba(0, 0, 0, 0.06);
-        }
+      .version-badge {
+        color: #141619;
+        background: rgba(255, 255, 255, 0.62);
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        text-shadow: none;
+      }
+      .version-badge-mobile {
+        color: #141619;
+        background: rgba(255, 255, 255, 0.62);
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        text-shadow: none;
+      }     
+      .dock-nav {
+        background: rgba(255, 255, 255, 0.66);
+        border: 1px solid rgba(0, 0, 0, 0.12);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+      }
+      .dock-nav a {
+        color: #141619;
+        text-shadow: none;
+      }
+      .dock-nav a + a {
+        border-left: 1px solid rgba(0, 0, 0, 0.10);
+      }
+      .dock-nav a:hover {
+        background: rgba(0, 0, 0, 0.06);
       }
       .card {
         box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
@@ -123,6 +181,12 @@
       }
       .btn-secondary:hover {
         background: rgba(0, 0, 0, 0.11);
+      }
+      .btn-youtube {
+        border: #f0f0f0;
+      }
+      .btn-instagram {
+        border: #f0f0f0;
       }
       .code-box {
         background: rgba(255, 255, 255, 0.58);
@@ -141,23 +205,48 @@
         color: #1b6930;
         border: 1px solid rgba(33, 122, 56, 0.30);
       }
+      @media (max-width: 768px) {
+        .version-badge {
+          display: none !important;
+        }
+      }
+      @media (min-width: 769px) { 
+        .version-badge-mobile {
+          display: none !important;
+        }
+      }
     }
   </style>
 </head>
+<script>
+  document.addEventListener("click", e => {
+    const menu = document.querySelector(".mobile-menu");
+    if (!menu) return;
+
+    if (e.target.closest(".mobile-menu-btn")) {
+      const isOpen = menu.classList.toggle("open");
+      e.target.closest(".mobile-menu-btn").setAttribute("aria-expanded", isOpen);
+    } else if (e.target.closest(".mobile-dropdown a") || !menu.contains(e.target)) {
+      menu.classList.remove("open");
+      const btn = menu.querySelector(".mobile-menu-btn");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+    }
+  });
+</script>
 <body>
-  <details class="mobile-menu">
-    <summary>&#9776; Menu</summary>
-    <ul>
+  <div class="mobile-menu">
+    <button type="button" class="mobile-menu-btn" aria-expanded="false">☰ Menu</button>
+    <ul class="mobile-dropdown">
       <li><a href="#downloads">Downloads</a></li>
       <li><a href="#repo">Repo</a></li>
       <li><a href="#social">Social</a></li>
       <li><a href="#changelog">Changelog</a></li>
     </ul>
-  </details>
+  </div>
   <header class="hero">
     <div class="hero-brand">
       <div class="version-badge-mobile">Current Version 1.1 Emerald Bay</div>
-      <img src="paxos-logo-text.png" alt="PaxOS" class="hero-logo" />
+      <img style="padding-top: 10px; "src="paxos-logo-text.png" alt="PaxOS" class="hero-logo" />
       <p class="hero-slogan">A New Way to Experience Your Computer</p>
     </div>
     <div class="hero-bottom">
@@ -215,7 +304,7 @@
           <h3>Join the PaxOS Beta Channel</h3>
           <p>Want to test upcoming features?</p>
           <div class="code-box">
-            <span style="color: #e6ece8; font-weight: 500;">Open <strong>About Computer</strong> &rarr; <strong>Updates</strong>, select the <strong>Beta</strong> channel, and click <strong>Apply</strong>.</span>
+            <span style="font-weight: 500;">Open <strong>About Computer</strong> &rarr; <strong>Updates</strong>, select the <strong>Beta</strong> channel, and click <strong>Apply</strong>.</span>
           </div>
         </div>
       </div>
@@ -240,8 +329,9 @@
           <div style="text-align: center; margin-top: 14px;">
             <a class="btn btn-youtube" style="text-align: center; justify-content: center;" href="https://youtube.com/@paxos-official"><b>Youtube<b></a>
             <a class="btn btn-instagram" style="text-align: center; justify-content: center;" href="https://instagram.com/paxos_official">Instagram</a>
-            <a class="btn btn-tiktok" style="text-align: center; justify-content: center;" href="https://tiktok.com">TikTok</a>
-            <a class="btn btn-twitter" style="text-align: center; justify-content: center;" href="https://x.com"><b>X<b></a>
+            <div style="text-align: center; margin-top: 4px">
+              <a class="btn btn-tiktok" style="text-align: center; justify-content: center;" href="https://tiktok.com">TikTok</a>
+              <a class="btn btn-twitter" style="text-align: center; justify-content: center;" href="https://x.com"><b>X<b></a>
           </div>
         </div>
       </div>
@@ -263,7 +353,7 @@
         })
     </script>
   </main>
-  <footer>&copy; 2026 PaxOS. Built on Kubuntu 26.04 LTS &amp; KDE Plasma 6.</footer>
+  <footer>&copy; 2026 PaxOS. All Rights Reserved.</footer>
   <script>
     function copyText(id, btn) {
       navigator.clipboard.writeText(document.getElementById(id).innerText).then(() => {
