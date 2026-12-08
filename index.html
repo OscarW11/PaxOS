@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light">
   <title>PaxOS — A New Way to Experience Your Computer</title>
   <link rel="preconnect" href="https://googleapis.com" />
   <link rel="preconnect" href="https://gstatic.com" crossorigin />
   <link href="https://googleapis.com" rel="stylesheet" />
   <style>
-    :root { --bg: #0f1113; --card: rgba(15, 18, 22, 0.80); --card-border: rgba(255, 255, 255, 0.12); --text: #f3f5f7; --muted: #a6aeb6; --accent: #3b82f6; --accent-hover: #2563eb; }
+    :root { --bg: #0f1113; --card: rgba(15, 18, 22, 0.80); --card-border: rgba(255, 255, 255, 0.12); --text: #f3f5f7; --muted: #a6aeb6; --accent: #3b82f6; --accent-hover: #2563eb;   --hero-bg: linear-gradient(180deg, rgba(10, 14, 20, 0.25) 0%, rgba(10, 14, 20, 0.35) 100%), url("hero-emerald-bay-dark.jpg"); }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body { font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text); line-height: 1.6; overflow-x: hidden; }
@@ -21,10 +22,13 @@
       height: 100vh;
       height: 100lvh;
       z-index: -1;
-      background: linear-gradient(180deg, rgba(10, 14, 20, 0.25) 0%, rgba(10, 14, 20, 0.35) 100%),
-                  url("hero-emerald-bay-dark.jpg") center center / cover no-repeat;
+      background-image: var(--hero-bg);
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
       transform: translateZ(0);
     }
+
 
     .version-badge-mobile { font-family: "JetBrains Mono", monospace; font-size: 0.92rem; font-weight: 500; color: #fff; background: rgba(18, 20, 24, 0.52); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.18); padding: 6px 6px; border-radius: 999px; width: 300px; align-self: center; margin: 0 auto; }
     .hero { position: relative; min-height: 100vh; width: 100%; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 64px 20px 26px; text-align: center; }
@@ -154,6 +158,8 @@
         --card-border: rgba(0, 0, 0, 0.10);
         --text: #141619;
         --muted: #343c44;
+        --hero-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.16) 100%),
+                  url("hero-emerald-bay-light.jpg");
       }
       body::before {
         background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.16) 100%),
