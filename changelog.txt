@@ -1,5 +1,3 @@
-Changelog
-
 v1.1
     -Initial Release of PaxOS 1.1 Emerald Bay.
 
